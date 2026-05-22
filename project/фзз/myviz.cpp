@@ -7,7 +7,7 @@ MyViz::MyViz(int sz) : Viz(sz) {}
 double MyViz::get() {
     double r = 0;
     for (int i = 0; i < n; i++) {
-        r = r + (i + 1) * a[i];
+   r += (i + 1) * a[i];
     }
     return r;
 }
